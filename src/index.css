@@ -1,0 +1,56 @@
+@import "tailwindcss";
+
+@theme {
+  --font-headline: "Libre Baskerville", serif;
+  --font-body: "Montserrat", sans-serif;
+  --font-label: "Montserrat", sans-serif;
+  --font-sans: "Plus Jakarta Sans", sans-serif;
+
+  /* Modern Rustic Palette */
+  --color-primary: #1a2e1f; /* Deep Forest Green */
+  --color-primary-container: #2d4a36; 
+  --color-on-primary: #fcf9f1;
+  
+  --color-secondary: #c69b3d; /* Honey Gold */
+  --color-secondary-container: #e6c278;
+  
+  --color-tertiary: #5d4037; /* Earthy Brown */
+  --color-tertiary-container: #8d6e63;
+  --color-on-tertiary-container: #fcf9f1;
+
+  --color-surface: #fcf9f1; /* Warm Stone / Cream */
+  --color-surface-dim: #f3f0e7;
+  --color-surface-bright: #ffffff;
+  --color-surface-container-lowest: #ffffff;
+  --color-surface-container-low: #f8f5ed;
+  --color-surface-container: #f1eee6;
+  --color-surface-container-high: #eae7df;
+  --color-surface-container-highest: #e4e1d9;
+  
+  --color-outline: #737973;
+  --color-outline-variant: #c3c8c1;
+  --color-on-surface: #1a2e1f;
+  --color-on-surface-variant: #434843;
+}
+
+@layer base {
+  @import url('https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Montserrat:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap');
+
+  body {
+    @apply bg-surface text-on-surface font-body antialiased;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-headline;
+  }
+}
+
+@layer utilities {
+  .paper-texture {
+    background-image: url("https://www.transparenttextures.com/patterns/paper-fibers.png");
+  }
+  
+  .glass-nav {
+    @apply bg-surface/80 backdrop-blur-md;
+  }
+}

@@ -1,0 +1,5 @@
+{
+  "name": "Ferndale Farm Norfolk",
+  "description": "Artisanal Norfolk dairy experience featuring heritage cheeses, farm operations management, and wholesale portals.",
+  "requestFramePermissions": ["geolocation"]
+}
